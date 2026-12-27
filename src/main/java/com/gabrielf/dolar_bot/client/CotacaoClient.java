@@ -5,9 +5,11 @@ import com.gabrielf.dolar_bot.dto.Cotacao;
 import com.gabrielf.dolar_bot.dto.RespostaCotacao;
 import com.gabrielf.dolar_bot.exception.CotacaoIndisponivelException;
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
 import org.springframework.web.client.RestClientException;
 
+@Component
 public class CotacaoClient {
 
     private final RestClient restClient;
